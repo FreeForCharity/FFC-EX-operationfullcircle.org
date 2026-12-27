@@ -20,7 +20,7 @@
 
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://freeforcharity.github.io/FFC-EX-operationfullcircle.org/.well-known/security.txt
-Canonical: https://freeforcharity.github.io/FFC-EX-operationfullcircle.org/security.txt
-Policy: https://freeforcharity.github.io/FFC-EX-operationfullcircle.org/vulnerability-disclosure-policy
-Acknowledgments: https://freeforcharity.github.io/FFC-EX-operationfullcircle.org/security-acknowledgements
+Canonical: https://operationfullcircle.org/.well-known/security.txt
+Canonical: https://operationfullcircle.org/security.txt
+Policy: https://operationfullcircle.org/vulnerability-disclosure-policy
+Acknowledgments: https://operationfullcircle.org/security-acknowledgements
