@@ -212,8 +212,8 @@ export const siteConfig: SiteConfig = {
     "Operation Full Circle is a nonprofit in Altoona, Pennsylvania. Its mission: to help people recover from life's down turns.",
   shortDescription:
     "Operation Full Circle is a nonprofit in Altoona, Pennsylvania. Its mission: to help people recover from life's down turns.",
-  // The project address until this repository serves the domain itself (public/CNAME).
-  url: 'https://freeforcharity.github.io',
+  // Served at its own domain, named in public/CNAME.
+  url: 'https://operationfullcircle.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['nonprofit', 'charity', 'Operation Full Circle'],
